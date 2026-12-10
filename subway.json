@@ -769,12 +769,6 @@
       "destination_1": "Government Center"
     },
     {
-      "name": "Fairbanks Street",
-      "id": "place-fbkst",
-      "destination_0": "Cleveland Circle",
-      "destination_1": "Government Center"
-    },
-    {
       "name": "Washington Square",
       "id": "place-bcnwa",
       "destination_0": "Cleveland Circle",
