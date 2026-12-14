@@ -740,12 +740,6 @@
         "destination_1": "Government Center"
       },
       {
-        "name": "Kent Street",
-        "id": "place-kntst",
-        "destination_0": "Cleveland Circle",
-        "destination_1": "Government Center"
-      },
-      {
         "name": "Saint Paul Street",
         "id": "place-stpul",
         "destination_0": "Cleveland Circle",
